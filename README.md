@@ -1,6 +1,6 @@
 
 <h1 align="center">👋  Hi, I'm Sai Mettupalli</h1>
-<h3 align="center">AI Engineer @ CDC, Chief AI Officer @ JRSS, and Rice CS Alumni</h3>
+<h3 align="center">AI Engineer @ Pentagon CDAO and Rice CS Alumni</h3>
 
 <img align="right" alt="Coding" width="400" src="https://www.mygo.ge/uploads/blog/1584023795.jpg">
 
@@ -8,7 +8,7 @@
 
 - 💬 Ask me about: **ML, NLP, CV, GenAI, RAG, Agents, Azure, Python, and more**
 
-- 📫 How to reach me: **srm@jrssinc.com**
+- 📫 How to reach me: **saikrmet@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
